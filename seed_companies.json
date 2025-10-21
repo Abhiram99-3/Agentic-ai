@@ -1,0 +1,16 @@
+[
+  {
+    "name": "DataIQ Inc",
+    "domain": "dataiq.com",
+    "industry": "B2B Software",
+    "employee_count": 120,
+    "tech_stack": ["AWS", "Snowflake", "Python"]
+  },
+  {
+    "name": "FinTechPro",
+    "domain": "fintechpro.com",
+    "industry": "FinTech",
+    "employee_count": 180,
+    "tech_stack": ["AI", "AWS", "Machine Learning"]
+  }
+]
